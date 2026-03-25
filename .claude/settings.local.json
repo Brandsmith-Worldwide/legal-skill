@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Read(//private/tmp/skill-extract/**)",
+      "Bash(rm -f /Users/apple/Documents/github_projects/skill/legal-agreement.skill)",
+      "Bash(zip -r /Users/apple/Documents/github_projects/skill/legal-agreement.skill legal-agreement/)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git fetch:*)",
+      "Bash(git checkout:*)",
+      "Bash(git pull:*)",
+      "Bash(git reset:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
